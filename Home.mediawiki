@@ -1,1 +1,1 @@
-Welcome to the Image-Classification wiki!
+Welcome to Deep Learning and Machine Learning wiki!
